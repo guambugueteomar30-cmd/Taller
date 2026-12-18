@@ -1,0 +1,610 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261217182603EE18T8</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261217182603Q9HV9R</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Documento sin título</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797549481922</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>10f63a3a-6224-421d-9e07-8330d0b3a66b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Página nueva</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>10f63a3a-6224-421d-9e07-8330d0b3a66b</odePageId>
+      <odeBlockId>block-mxs6jy42-m5yp8vjwx</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>10f63a3a-6224-421d-9e07-8330d0b3a66b</odePageId>
+          <odeBlockId>block-mxs6jy42-m5yp8vjwx</odeBlockId>
+          <odeIdeviceId>idevice-1797549488495-4jplbxpnk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <style>
+#taller-photoshop {
+  font-family: Arial, sans-serif;
+  color: #263248;
+  line-height: 1.7;
+  max-width: 1100px;
+  margin: auto;
+}
+#taller-photoshop * {box-sizing:border-box;}
+#taller-photoshop h1,#taller-photoshop h2,#taller-photoshop h3 {
+  color:#5141a5;
+}
+#taller-photoshop h2 {
+  border-bottom:2px solid #ded8ff;
+  padding-bottom:9px;
+  margin-top:35px;
+}
+#taller-photoshop .hero {
+  background:linear-gradient(135deg,#111827,#29215d,#6746b5);
+  color:white;
+  text-align:center;
+  padding:55px 20px;
+  border-radius:16px;
+  margin-bottom:25px;
+}
+#taller-photoshop .hero h1 {
+  color:white;
+  font-size:36px;
+  margin:12px 0;
+}
+#taller-photoshop .hero h2 {
+  color:#e1d9ff;
+  border:0;
+  font-size:19px;
+  margin:10px 0;
+}
+#taller-photoshop .hero p {color:white;}
+#taller-photoshop .nav {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:15px;
+  background:#f3f0ff;
+  border-radius:12px;
+  margin:20px 0;
+}
+#taller-photoshop .nav a {
+  background:#5141a5;
+  color:white;
+  padding:9px 13px;
+  text-decoration:none;
+  border-radius:7px;
+  font-size:13px;
+}
+#taller-photoshop .card {
+  background:#f5f3ff;
+  border-left:5px solid #7256c9;
+  padding:17px;
+  border-radius:9px;
+  margin:15px 0;
+}
+#taller-photoshop .exercise {
+  border:1px solid #e4e0f1;
+  border-radius:12px;
+  padding:20px;
+  margin:25px 0;
+  background:white;
+}
+#taller-photoshop .tag {
+  display:inline-block;
+  background:#eee9ff;
+  color:#5141a5;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:bold;
+}
+#taller-photoshop .grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:13px;
+  margin:15px 0;
+}
+#taller-photoshop .evidence {
+  background:#f4f4f8;
+  border:2px dashed #aaa4c3;
+  min-height:150px;
+  border-radius:9px;
+  padding:15px;
+  text-align:center;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  color:#5e5a70;
+}
+#taller-photoshop .evidence strong {
+  color:#5141a5;
+  margin-bottom:8px;
+}
+#taller-photoshop .result {
+  background:#eff8f3;
+  border-left:5px solid #42966c;
+  border-radius:8px;
+  padding:15px;
+  margin-top:18px;
+}
+#taller-photoshop .step {
+  padding:12px 15px;
+  border-bottom:1px solid #eceaf2;
+}
+#taller-photoshop table {
+  border-collapse:collapse;
+  width:100%;
+  margin:15px 0;
+  font-size:14px;
+}
+#taller-photoshop th {
+  background:#5141a5;
+  color:white;
+  padding:11px;
+  text-align:left;
+}
+#taller-photoshop td {
+  padding:10px;
+  border-bottom:1px solid #e5e2ee;
+}
+#taller-photoshop .footer {
+  background:#24204d;
+  color:white;
+  text-align:center;
+  border-radius:12px;
+  padding:25px;
+  margin-top:35px;
+}
+#taller-photoshop .footer h2 {color:white;border:0;}
+#taller-photoshop .small {
+  color:#77758a;
+  font-size:12px;
+}
+@media(max-width:600px) {
+  #taller-photoshop .grid {grid-template-columns:1fr;}
+  #taller-photoshop .hero h1 {font-size:27px;}
+  #taller-photoshop .exercise {padding:13px;}
+}
+</style>
+<div id="taller-photoshop"><!-- PORTADA -->
+<div class="hero" id="inicio">
+<div style="font-size: 45px;">✦</div>
+<p style="letter-spacing: 4px; font-size: 12px;">DISEÑO GRÁFICO · 2026</p>
+<h1>TALLER DE PHOTOSHOP</h1>
+<h2>Edición de escenas, fotomontaje y retoque de retratos</h2>
+<div style="width: 65px; height: 4px; background: #b49aff; margin: 25px auto;"><br /></div>
+<p><strong>Asignatura:</strong> Diseño Gráfico<br /><strong>Estudiante:</strong> Sara Torres, Guambuguete Omar<br /><strong>Semestre:</strong> 7mo B<br /><strong>Docente:</strong> PhD. Victor Zapata<br /><br /></p>
+<div style="background: #ffffff20; padding: 13px; border-radius: 8px; margin-top: 25px;">UNIVERSIDAD CENTRAL DEL ECUADOR</div>
+</div>
+<!-- NAVEGACIÓN -->
+<div class="nav"><a href="#introduccion">Introducción</a> <a href="#parte1">Parte 1</a> <a href="#parte2">Parte 2</a> <a href="#parte3">Parte 3</a> <a href="#entrega">Entrega</a> <a href="#conclusiones">Conclusiones</a></div>
+<!-- INTRODUCCIÓN -->
+<section id="introduccion">
+<h2>Presentación del taller</h2>
+<p>El presente taller tiene como finalidad aplicar diferentes herramientas de Adobe Photoshop mediante ejercicios prácticos de edición y manipulación digital de imágenes. Las actividades permiten trabajar en la eliminación y duplicación de elementos, reconstrucción de fondos, creación de fotomontajes y retoque de retratos.</p>
+<p>En este informe se presenta el desarrollo de cada ejercicio, las herramientas utilizadas y las evidencias visuales que permiten comparar las fotografías originales con los resultados obtenidos.</p>
+<div class="card">
+<h3 style="margin-top: 0;">Objetivo general</h3>
+<p>Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>
+</div>
+<h3>Organización del taller</h3>
+<ul>
+<li>Parte 1: Transformación de escenas.</li>
+<li>Parte 2: Fotomontaje en Ciudad del Cabo.</li>
+<li>Parte 3: Retoque de dos retratos.</li>
+<li>Parte 4: Preparación y organización de la entrega.</li>
+</ul>
+</section>
+<!-- PARTE 1 -->
+<section id="parte1">
+<h2>01. Transformación de escenas</h2>
+<p>En esta sección se presentan seis ejercicios de edición fotográfica. Se utilizan herramientas de selección, eliminación de objetos, clonación, reconstrucción de fondos y duplicación de elementos.</p>
+<div class="card"><strong>Objetivo:</strong>
+<p>Modificar las fotografías proporcionadas por el docente, procurando conservar la naturalidad de los fondos e integrar correctamente los elementos editados.</p>
+</div>
+<!-- REBAÑO -->
+<div class="exercise"><span class="tag">EJERCICIO 01</span>
+<h3>Rebaño</h3>
+<p><strong>Objetivo:</strong> Eliminar la oveja que se encuentra separada del grupo, ubicada a la derecha de la fotografía, reconstruyendo el césped y corrigiendo su sombra.</p>
+<p><strong>Herramientas:</strong> Rellenar según el contenido y Tampón de clonar.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1. Preparación:</strong> Se abrió la fotografía original en Photoshop y se conservó la capa inicial para mantener una copia de seguridad.</div>
+<div class="step"><strong>Paso 2. Selección:</strong> Se seleccionó la oveja ubicada a la derecha de la imagen, incluyendo su sombra.</div>
+<div class="step"><strong>Paso 3. Eliminación:</strong> Se utilizó Rellenar según el contenido para retirar el elemento y reconstruir el área del césped.</div>
+<div class="step"><strong>Paso 4. Corrección:</strong> Se aplicó el Tampón de clonar para corregir detalles, mejorar la textura del pasto y eliminar los restos de sombra.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/rebaño.jpg" width="1912" height="1434" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/rebaño2.png" width="2000" height="1128" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se eliminó la oveja indicada y se reconstruyó el césped, procurando conservar la continuidad visual del paisaje.</p>
+</div>
+</div>
+<!-- PECES CORAL -->
+<div class="exercise"><span class="tag">EJERCICIO 02</span>
+<h3>Peces de coral</h3>
+<p><strong>Objetivo:</strong> Eliminar un pez pequeño que se encuentra rodeado de agua y reconstruir el fondo acuático.</p>
+<p><strong>Herramientas:</strong> Parche y Rellenar según el contenido.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrió la fotografía de los peces de coral en Photoshop.</div>
+<div class="step"><strong>Paso 2.</strong> Se seleccionó el pez pequeño que debía retirarse de la escena.</div>
+<div class="step"><strong>Paso 3.</strong> Se aplicó la herramienta Parche o Rellenar según el contenido para eliminar el pez y reconstruir el área.</div>
+<div class="step"><strong>Paso 4.</strong> Se revisó la transición de colores del agua para conservar la continuidad entre los tonos azules y verdes.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/peces+coral.jpg" width="2000" height="3000" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/pezcoral_1.png" width="512" height="288" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se eliminó el pez seleccionado y se reconstruyó el fondo acuático, procurando conservar los cambios de tonalidad del agua.</p>
+</div>
+</div>
+<!-- PECES PAYASO -->
+<div class="exercise"><span class="tag">EJERCICIO 03</span>
+<h3>Peces payaso</h3>
+<p><strong>Objetivo:</strong> Añadir dos peces a partir de los elementos existentes en la fotografía, utilizando diferentes escalas para generar sensación de profundidad.</p>
+<p><strong>Herramientas:</strong> Selección, máscara de capa y Transformación libre.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrió la fotografía original y se seleccionó uno de los peces payaso.</div>
+<div class="step"><strong>Paso 2.</strong> Se realizó el recorte del pez procurando conservar el contorno de las aletas.</div>
+<div class="step"><strong>Paso 3.</strong> Se aplicó una máscara de capa para perfeccionar los bordes de la selección.</div>
+<div class="step"><strong>Paso 4.</strong> Se duplicó el elemento y se utilizó Transformación libre para modificar su tamaño y posición.</div>
+<div class="step"><strong>Paso 5.</strong> Se ajustó el tamaño de uno de los peces para representar una mayor distancia dentro de la escena.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/peces+payasos.jpg" width="2000" height="3004" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/pezpayaso.png" width="1919" height="1079" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se incorporaron dos peces adicionales, utilizando diferentes escalas y cuidando los bordes para integrarlos en la composición.</p>
+</div>
+</div>
+<!-- GLOBOS -->
+<div class="exercise"><span class="tag">EJERCICIO 04</span>
+<h3>Globos aerostáticos</h3>
+<p><strong>Objetivo:</strong> Eliminar un globo aislado, mover otro y añadir una copia de un tercer globo.</p>
+<p><strong>Herramientas:</strong> Rellenar según el contenido, Movimiento con detección de contenido y duplicación de capas.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrió la fotografía de los globos aerostáticos en Photoshop.</div>
+<div class="step"><strong>Paso 2.</strong> Se seleccionó el globo aislado y se eliminó utilizando Rellenar según el contenido.</div>
+<div class="step"><strong>Paso 3.</strong> Se utilizó Movimiento con detección de contenido para trasladar otro globo a un espacio libre del cielo.</div>
+<div class="step"><strong>Paso 4.</strong> Se duplicó la capa de un tercer globo para añadir una nueva copia en la composición.</div>
+<div class="step"><strong>Paso 5.</strong> Se revisaron las áreas intervenidas para corregir posibles irregularidades del cielo.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/globos+aerostaticos.jpg" width="2000" height="2500" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/globos.png" width="1919" height="1079" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se modificó la distribución de los globos aerostáticos mediante eliminación, movimiento y duplicación, procurando mantener la naturalidad del cielo.</p>
+</div>
+</div>
+<!-- JIRAFAS -->
+<div class="exercise"><span class="tag">EJERCICIO 05</span>
+<h3>Jirafa y Jirafa 2</h3>
+<p><strong>Objetivo:</strong> Eliminar la jirafa original de la imagen Jirafa 2 e incorporar dos jirafas provenientes de la fotografía Jirafa.</p>
+<p><strong>Herramientas:</strong> Rellenar según el contenido, Tampón de clonar, máscara de capa y Transformación libre.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrieron las fotografías Jirafa y Jirafa 2 en Photoshop.</div>
+<div class="step"><strong>Paso 2.</strong> En Jirafa 2 se seleccionó y eliminó la jirafa original mediante Rellenar según el contenido.</div>
+<div class="step"><strong>Paso 3.</strong> Se utilizó el Tampón de clonar para corregir el pastizal y recuperar la continuidad del fondo.</div>
+<div class="step"><strong>Paso 4.</strong> Desde la fotografía Jirafa se recortó el animal mediante una selección y una máscara de capa.</div>
+<div class="step"><strong>Paso 5.</strong> Se incorporó la jirafa al nuevo escenario y se duplicó para obtener una segunda figura.</div>
+<div class="step"><strong>Paso 6.</strong> Se modificaron las escalas y posiciones utilizando Transformación libre.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/jirafa2.jpg" width="1920" height="1440" alt="" /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/jirafa.png" width="1919" height="1079" alt="" /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se reconstruyó el pastizal y se incorporaron dos jirafas de diferentes tamaños, ubicadas fuera de la posición original.</p>
+</div>
+</div>
+<!-- GRULLA -->
+<div class="exercise"><span class="tag">EJERCICIO 06</span>
+<h3>Grulla</h3>
+<p><strong>Objetivo:</strong> Duplicar el ave y ubicar una copia en otro tramo de la rama, integrándola con la vegetación.</p>
+<p><strong>Herramientas:</strong> Selección, máscara de capa y Transformación libre.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrió la fotografía original de la grulla.</div>
+<div class="step"><strong>Paso 2.</strong> Se seleccionó el ave y se realizó el recorte, procurando conservar sus detalles.</div>
+<div class="step"><strong>Paso 3.</strong> Se aplicó una máscara de capa para perfeccionar los bordes.</div>
+<div class="step"><strong>Paso 4.</strong> Se duplicó la capa del ave y se utilizó Transformación libre para modificar su tamaño y ubicación.</div>
+<div class="step"><strong>Paso 5.</strong> Se integró la copia con la vegetación, procurando que algunas hojas cubrieran parcialmente su base.</div>
+<h4>Evidencias del proceso</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/grulla.jpg" width="563" height="832" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/ramapajaro.png" width="1919" height="1079" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se duplicó el ave y se incorporó en otro tramo de la rama, procurando mantener una integración natural con las hojas.</p>
+</div>
+</div>
+</section>
+<!-- PARTE 2 -->
+<section id="parte2">
+<h2>02. Fotomontaje: Aparece en Ciudad del Cabo</h2>
+<p>En esta actividad se realiza un fotomontaje utilizando una fotografía personal de cuerpo entero y un paisaje de Ciudad del Cabo.</p>
+<div class="card"><strong>Objetivo:</strong>
+<p>Integrar una fotografía propia en un paisaje, ajustando el recorte, tamaño, iluminación, color y sombra para conseguir una composición visual coherente.</p>
+</div>
+<h3>Herramientas utilizadas</h3>
+<ul>
+<li>Selección de sujeto.</li>
+<li>Máscara de capa.</li>
+<li>Transformación libre.</li>
+<li>Ajustes de brillo y color.</li>
+<li>Creación de sombras.</li>
+</ul>
+<h3>Desarrollo del procedimiento</h3>
+<div class="step"><strong>Paso 1. Fotografía personal.</strong><br />Se tomó una fotografía de cuerpo entero, procurando que los pies fueran visibles y que la iluminación fuera adecuada para el montaje.</div>
+<div class="step"><strong>Paso 2. Preparación del escenario.</strong><br />Se eliminó a la persona original de la fotografía de Ciudad del Cabo y se reconstruyeron las áreas afectadas, conservando las olas, rocas y horizonte.</div>
+<div class="step"><strong>Paso 3. Incorporación de la figura.</strong><br />Se utilizó Selección de sujeto para recortar la fotografía personal y posteriormente se aplicó una máscara de capa.</div>
+<div class="step"><strong>Paso 4. Ajuste de escala.</strong><br />Se modificó el tamaño y la posición de la figura para ubicar los pies sobre una roca, respetando la perspectiva.</div>
+<div class="step"><strong>Paso 5. Integración final.</strong><br />Se ajustaron el brillo y el color de la figura y se incorporó una sombra suave debajo de los pies.</div>
+<h3>Evidencias del fotomontaje</h3>
+<div class="card"><strong>Fotografía personal original</strong>
+<div class="evidence" style="margin-top: 10px;"><img src="{{context_path}}/content/resources/WhatsApp Image 2026-12-17 at 17.24.13.jpeg" width="275" height="366" alt="" /><br /></div>
+</div>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/Ciudad+del+Cabo.jpg" width="1467" height="997" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/ciudad.png" width="1919" height="1079" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se integró la fotografía personal en el paisaje de Ciudad del Cabo, realizando ajustes de escala, iluminación y sombra para conseguir una composición visual coherente.</p>
+</div>
+</section>
+<!-- PARTE 3 -->
+<section id="parte3">
+<h2>03. Retoque de retratos</h2>
+<p>Esta sección comprende dos ejercicios orientados a corregir imperfecciones y mejorar la apariencia de los retratos mediante herramientas de retoque fotográfico.</p>
+<!-- RETRATO PRÁCTICA -->
+<div class="exercise"><span class="tag">RETRATO 01</span>
+<h3>Retrato de práctica</h3>
+<p><strong>Objetivo:</strong> Corregir manchas puntuales del rostro y cuello, suavizar líneas marcadas y conservar la textura natural de la piel.</p>
+<p><strong>Herramientas:</strong> Pincel corrector puntual, Pincel corrector y ajuste de opacidad.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1.</strong> Se abrió la fotografía en blanco y negro proporcionada por el docente.</div>
+<div class="step"><strong>Paso 2.</strong> Se utilizó el Pincel corrector puntual para corregir manchas e imperfecciones del rostro y cuello.</div>
+<div class="step"><strong>Paso 3.</strong> Se aplicó el Pincel corrector tomando muestras de piel cercana para suavizar las líneas más marcadas alrededor de los ojos y en la frente.</div>
+<div class="step"><strong>Paso 4.</strong> Se ajustó la opacidad de la capa de retoque para conservar la textura natural y la expresión de la sonrisa.</div>
+<h4>Evidencias del retoque</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/retrato.jpg" width="1920" height="1264" alt="" /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/carfa.png" width="1915" height="1068" alt="" /><br /></strong></div>
+</div>
+<h4>Acercamiento de la zona retocada</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/Screenshot_1.png" width="1919" height="1079" alt="" /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/brazo.png" width="1919" height="1079" alt="" /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se corrigieron las imperfecciones indicadas y se suavizaron algunas líneas, procurando conservar la textura de la piel y la expresión original.</p>
+</div>
+</div>
+<!-- RETRATO PROPIO -->
+<div class="exercise"><span class="tag">RETRATO 02</span>
+<h3>Retrato propio</h3>
+<p><strong>Objetivo:</strong> Realizar un retoque facial localizado y mejorar la luminosidad de una fotografía personal.</p>
+<p><strong>Herramientas:</strong> Pincel corrector puntual, Curvas o Niveles y capas de ajuste.</p>
+<h4>Desarrollo del procedimiento</h4>
+<div class="step"><strong>Paso 1. Fotografía inicial.</strong><br />Se tomó una fotografía propia del rostro con iluminación suave y una expresión seleccionada.</div>
+<div class="step"><strong>Paso 2. Corrección de detalles.</strong><br />Se utilizó el Pincel corrector puntual para eliminar manchas temporales, brillos o pequeños detalles que distraían la atención.</div>
+<div class="step"><strong>Paso 3. Ajuste de luminosidad.</strong><br />Se aplicó una capa de ajuste de Curvas o Niveles para mejorar la iluminación y destacar la expresión facial.</div>
+<div class="step"><strong>Paso 4. Comparación.</strong><br />Se compararon las fotografías original y editada al 100 % para revisar la textura de la piel y a tamaño completo para comprobar el resultado general.</div>
+<h4>Evidencias del retoque</h4>
+<div class="grid">
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/WhatsApp Image 2026-12-17 at 17.46.07.jpeg" width="1280" height="960" alt="" /><br /></strong></div>
+<div class="evidence"><strong><img src="{{context_path}}/content/resources/Screenshot_2.png" width="1920" height="1080" alt="" /><br /></strong></div>
+</div>
+<div class="result"><strong>Resultado obtenido:</strong>
+<p>Se mejoró la luminosidad del retrato y se corrigieron detalles puntuales, procurando conservar los rasgos y la textura natural de la piel.</p>
+</div>
+</div>
+</section>
+<!-- ENTREGA -->
+<section id="entrega">
+<h2>04. Preparación y organización de la entrega</h2>
+<p>En esta sección se presenta la organización de los archivos editables y las evidencias correspondientes a los ejercicios desarrollados.</p>
+<h3>Archivos PSD solicitados</h3>
+<div style="overflow-x: auto;">
+<table style="width: 100%; height: 449.969px;">
+<tbody>
+<tr style="height: 46.7969px;">
+<th style="width: 9.892%; height: 46.7969px;">N.º</th>
+<th style="width: 40.4829%; height: 46.7969px;">Nombre del archivo</th>
+<th style="width: 49.5341%; height: 46.7969px;">Contenido</th>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">01</td>
+<td title="rebaño.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/rebaño.psd" title="rebaño.psd">rebaño.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Eliminación de oveja</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">02</td>
+<td title="peces+coral.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/peces+coral.psd" title="peces+coral.psd">peces+coral.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Eliminación de pez</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">03</td>
+<td title="peces+payasos.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/peces+payasos.psd" title="peces+payasos.psd">peces+payasos.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Duplicación de peces</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">04</td>
+<td title="globos+aerostaticos.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/globos+aerostaticos.psd" title="globos+aerostaticos.psd">globos+aerostaticos.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Edición de globos aerostáticos</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">05</td>
+<td title="jirafa.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/jirafa.psd" title="jirafa.psd">jirafa.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Montaje de dos jirafas</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">06</td>
+<td title="grulla.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/grulla.psd" title="grulla.psd">grulla.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Duplicación del ave</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">07</td>
+<td title="Ciudad+del+Cabo.psd" style="width: 40.4829%; height: 44.7969px;"><a href="{{context_path}}/content/resources/Ciudad+del+Cabo.psd" title="Ciudad+del+Cabo.psd">Ciudad+del+Cabo.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Fotomontaje personal</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">08</td>
+<td style="width: 40.4829%; height: 44.7969px;" title="retrato.psd"><a href="{{context_path}}/content/resources/retrato.psd" title="retrato.psd">retrato.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Retoque del retrato entregado</td>
+</tr>
+<tr style="height: 44.7969px;">
+<td style="width: 9.892%; height: 44.7969px;">09</td>
+<td style="width: 40.4829%; height: 44.7969px;" title="Retoque-Retrato.psd"><a href="{{context_path}}/content/resources/Retoque-Retrato.psd" title="Retoque-Retrato.psd">Retoque-Retrato.psd</a></td>
+<td style="width: 49.5341%; height: 44.7969px;">Retoque del retrato personal</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><br /></p>
+</section>
+<!-- CONCLUSIONES -->
+<section id="conclusiones">
+<h2>Conclusiones</h2>
+<p>El desarrollo del taller permitió aplicar diferentes herramientas de Adobe Photoshop mediante ejercicios prácticos de edición y manipulación digital de imágenes.</p>
+<p>Durante las actividades se trabajó en la eliminación y duplicación de elementos, reconstrucción de fondos, selección de objetos y creación de fotomontajes, procurando mantener la coherencia visual de las fotografías.</p>
+<p>Asimismo, los ejercicios de retoque facial permitieron practicar la corrección de imperfecciones y los ajustes de luminosidad, teniendo en cuenta la importancia de conservar la textura natural de la piel y los rasgos originales.</p>
+<p>Finalmente, se fortalecieron los conocimientos sobre el manejo de capas, máscaras y herramientas de edición, así como la organización de archivos en formato PSD.</p>
+</section>
+<!-- PIE DE PÁGINA -->
+<div class="footer">
+<h2>FIN DEL TALLER</h2>
+<p>Edición de escenas · Fotomontaje · Retoque de retratos</p>
+<p style="font-size: 13px;">Universidad Central del Ecuador · Diseño Gráfico · 2026</p>
+<a href="#inicio" style="color: #e2d9ff;">↑ Volver al inicio</a></div>
+</div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797549488495-4jplbxpnk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<style>\n#taller-photoshop {\n  font-family: Arial, sans-serif;\n  color: #263248;\n  line-height: 1.7;\n  max-width: 1100px;\n  margin: auto;\n}\n#taller-photoshop * {box-sizing:border-box;}\n#taller-photoshop h1,#taller-photoshop h2,#taller-photoshop h3 {\n  color:#5141a5;\n}\n#taller-photoshop h2 {\n  border-bottom:2px solid #ded8ff;\n  padding-bottom:9px;\n  margin-top:35px;\n}\n#taller-photoshop .hero {\n  background:linear-gradient(135deg,#111827,#29215d,#6746b5);\n  color:white;\n  text-align:center;\n  padding:55px 20px;\n  border-radius:16px;\n  margin-bottom:25px;\n}\n#taller-photoshop .hero h1 {\n  color:white;\n  font-size:36px;\n  margin:12px 0;\n}\n#taller-photoshop .hero h2 {\n  color:#e1d9ff;\n  border:0;\n  font-size:19px;\n  margin:10px 0;\n}\n#taller-photoshop .hero p {color:white;}\n#taller-photoshop .nav {\n  display:flex;\n  flex-wrap:wrap;\n  gap:8px;\n  padding:15px;\n  background:#f3f0ff;\n  border-radius:12px;\n  margin:20px 0;\n}\n#taller-photoshop .nav a {\n  background:#5141a5;\n  color:white;\n  padding:9px 13px;\n  text-decoration:none;\n  border-radius:7px;\n  font-size:13px;\n}\n#taller-photoshop .card {\n  background:#f5f3ff;\n  border-left:5px solid #7256c9;\n  padding:17px;\n  border-radius:9px;\n  margin:15px 0;\n}\n#taller-photoshop .exercise {\n  border:1px solid #e4e0f1;\n  border-radius:12px;\n  padding:20px;\n  margin:25px 0;\n  background:white;\n}\n#taller-photoshop .tag {\n  display:inline-block;\n  background:#eee9ff;\n  color:#5141a5;\n  padding:5px 10px;\n  border-radius:20px;\n  font-size:12px;\n  font-weight:bold;\n}\n#taller-photoshop .grid {\n  display:grid;\n  grid-template-columns:repeat(2,minmax(0,1fr));\n  gap:13px;\n  margin:15px 0;\n}\n#taller-photoshop .evidence {\n  background:#f4f4f8;\n  border:2px dashed #aaa4c3;\n  min-height:150px;\n  border-radius:9px;\n  padding:15px;\n  text-align:center;\n  display:flex;\n  flex-direction:column;\n  align-items:center;\n  justify-content:center;\n  color:#5e5a70;\n}\n#taller-photoshop .evidence strong {\n  color:#5141a5;\n  margin-bottom:8px;\n}\n#taller-photoshop .result {\n  background:#eff8f3;\n  border-left:5px solid #42966c;\n  border-radius:8px;\n  padding:15px;\n  margin-top:18px;\n}\n#taller-photoshop .step {\n  padding:12px 15px;\n  border-bottom:1px solid #eceaf2;\n}\n#taller-photoshop table {\n  border-collapse:collapse;\n  width:100%;\n  margin:15px 0;\n  font-size:14px;\n}\n#taller-photoshop th {\n  background:#5141a5;\n  color:white;\n  padding:11px;\n  text-align:left;\n}\n#taller-photoshop td {\n  padding:10px;\n  border-bottom:1px solid #e5e2ee;\n}\n#taller-photoshop .footer {\n  background:#24204d;\n  color:white;\n  text-align:center;\n  border-radius:12px;\n  padding:25px;\n  margin-top:35px;\n}\n#taller-photoshop .footer h2 {color:white;border:0;}\n#taller-photoshop .small {\n  color:#77758a;\n  font-size:12px;\n}\n@media(max-width:600px) {\n  #taller-photoshop .grid {grid-template-columns:1fr;}\n  #taller-photoshop .hero h1 {font-size:27px;}\n  #taller-photoshop .exercise {padding:13px;}\n}\n</style>\n<div id=\"taller-photoshop\"><!-- PORTADA -->\n<div class=\"hero\" id=\"inicio\">\n<div style=\"font-size: 45px;\">✦</div>\n<p style=\"letter-spacing: 4px; font-size: 12px;\">DISEÑO GRÁFICO · 2026</p>\n<h1>TALLER DE PHOTOSHOP</h1>\n<h2>Edición de escenas, fotomontaje y retoque de retratos</h2>\n<div style=\"width: 65px; height: 4px; background: #b49aff; margin: 25px auto;\"><br /></div>\n<p><strong>Asignatura:</strong> Diseño Gráfico<br /><strong>Estudiante:</strong> Sara Torres, Guambuguete Omar<br /><strong>Semestre:</strong> 7mo B<br /><strong>Docente:</strong> PhD. Victor Zapata<br /><br /></p>\n<div style=\"background: #ffffff20; padding: 13px; border-radius: 8px; margin-top: 25px;\">UNIVERSIDAD CENTRAL DEL ECUADOR</div>\n</div>\n<!-- NAVEGACIÓN -->\n<div class=\"nav\"><a href=\"#introduccion\">Introducción</a> <a href=\"#parte1\">Parte 1</a> <a href=\"#parte2\">Parte 2</a> <a href=\"#parte3\">Parte 3</a> <a href=\"#entrega\">Entrega</a> <a href=\"#conclusiones\">Conclusiones</a></div>\n<!-- INTRODUCCIÓN -->\n<section id=\"introduccion\">\n<h2>Presentación del taller</h2>\n<p>El presente taller tiene como finalidad aplicar diferentes herramientas de Adobe Photoshop mediante ejercicios prácticos de edición y manipulación digital de imágenes. Las actividades permiten trabajar en la eliminación y duplicación de elementos, reconstrucción de fondos, creación de fotomontajes y retoque de retratos.</p>\n<p>En este informe se presenta el desarrollo de cada ejercicio, las herramientas utilizadas y las evidencias visuales que permiten comparar las fotografías originales con los resultados obtenidos.</p>\n<div class=\"card\">\n<h3 style=\"margin-top: 0;\">Objetivo general</h3>\n<p>Eliminar, mover y duplicar elementos de una fotografía, reconstruir el fondo e integrar fotografías propias en un montaje y en un ejercicio de retoque facial.</p>\n</div>\n<h3>Organización del taller</h3>\n<ul>\n<li>Parte 1: Transformación de escenas.</li>\n<li>Parte 2: Fotomontaje en Ciudad del Cabo.</li>\n<li>Parte 3: Retoque de dos retratos.</li>\n<li>Parte 4: Preparación y organización de la entrega.</li>\n</ul>\n</section>\n<!-- PARTE 1 -->\n<section id=\"parte1\">\n<h2>01. Transformación de escenas</h2>\n<p>En esta sección se presentan seis ejercicios de edición fotográfica. Se utilizan herramientas de selección, eliminación de objetos, clonación, reconstrucción de fondos y duplicación de elementos.</p>\n<div class=\"card\"><strong>Objetivo:</strong>\n<p>Modificar las fotografías proporcionadas por el docente, procurando conservar la naturalidad de los fondos e integrar correctamente los elementos editados.</p>\n</div>\n<!-- REBAÑO -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 01</span>\n<h3>Rebaño</h3>\n<p><strong>Objetivo:</strong> Eliminar la oveja que se encuentra separada del grupo, ubicada a la derecha de la fotografía, reconstruyendo el césped y corrigiendo su sombra.</p>\n<p><strong>Herramientas:</strong> Rellenar según el contenido y Tampón de clonar.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1. Preparación:</strong> Se abrió la fotografía original en Photoshop y se conservó la capa inicial para mantener una copia de seguridad.</div>\n<div class=\"step\"><strong>Paso 2. Selección:</strong> Se seleccionó la oveja ubicada a la derecha de la imagen, incluyendo su sombra.</div>\n<div class=\"step\"><strong>Paso 3. Eliminación:</strong> Se utilizó Rellenar según el contenido para retirar el elemento y reconstruir el área del césped.</div>\n<div class=\"step\"><strong>Paso 4. Corrección:</strong> Se aplicó el Tampón de clonar para corregir detalles, mejorar la textura del pasto y eliminar los restos de sombra.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/rebaño.jpg\" width=\"1912\" height=\"1434\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/rebaño2.png\" width=\"2000\" height=\"1128\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se eliminó la oveja indicada y se reconstruyó el césped, procurando conservar la continuidad visual del paisaje.</p>\n</div>\n</div>\n<!-- PECES CORAL -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 02</span>\n<h3>Peces de coral</h3>\n<p><strong>Objetivo:</strong> Eliminar un pez pequeño que se encuentra rodeado de agua y reconstruir el fondo acuático.</p>\n<p><strong>Herramientas:</strong> Parche y Rellenar según el contenido.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrió la fotografía de los peces de coral en Photoshop.</div>\n<div class=\"step\"><strong>Paso 2.</strong> Se seleccionó el pez pequeño que debía retirarse de la escena.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se aplicó la herramienta Parche o Rellenar según el contenido para eliminar el pez y reconstruir el área.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Se revisó la transición de colores del agua para conservar la continuidad entre los tonos azules y verdes.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/peces+coral.jpg\" width=\"2000\" height=\"3000\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/pezcoral_1.png\" width=\"512\" height=\"288\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se eliminó el pez seleccionado y se reconstruyó el fondo acuático, procurando conservar los cambios de tonalidad del agua.</p>\n</div>\n</div>\n<!-- PECES PAYASO -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 03</span>\n<h3>Peces payaso</h3>\n<p><strong>Objetivo:</strong> Añadir dos peces a partir de los elementos existentes en la fotografía, utilizando diferentes escalas para generar sensación de profundidad.</p>\n<p><strong>Herramientas:</strong> Selección, máscara de capa y Transformación libre.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrió la fotografía original y se seleccionó uno de los peces payaso.</div>\n<div class=\"step\"><strong>Paso 2.</strong> Se realizó el recorte del pez procurando conservar el contorno de las aletas.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se aplicó una máscara de capa para perfeccionar los bordes de la selección.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Se duplicó el elemento y se utilizó Transformación libre para modificar su tamaño y posición.</div>\n<div class=\"step\"><strong>Paso 5.</strong> Se ajustó el tamaño de uno de los peces para representar una mayor distancia dentro de la escena.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/peces+payasos.jpg\" width=\"2000\" height=\"3004\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/pezpayaso.png\" width=\"1919\" height=\"1079\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se incorporaron dos peces adicionales, utilizando diferentes escalas y cuidando los bordes para integrarlos en la composición.</p>\n</div>\n</div>\n<!-- GLOBOS -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 04</span>\n<h3>Globos aerostáticos</h3>\n<p><strong>Objetivo:</strong> Eliminar un globo aislado, mover otro y añadir una copia de un tercer globo.</p>\n<p><strong>Herramientas:</strong> Rellenar según el contenido, Movimiento con detección de contenido y duplicación de capas.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrió la fotografía de los globos aerostáticos en Photoshop.</div>\n<div class=\"step\"><strong>Paso 2.</strong> Se seleccionó el globo aislado y se eliminó utilizando Rellenar según el contenido.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se utilizó Movimiento con detección de contenido para trasladar otro globo a un espacio libre del cielo.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Se duplicó la capa de un tercer globo para añadir una nueva copia en la composición.</div>\n<div class=\"step\"><strong>Paso 5.</strong> Se revisaron las áreas intervenidas para corregir posibles irregularidades del cielo.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/globos+aerostaticos.jpg\" width=\"2000\" height=\"2500\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/globos.png\" width=\"1919\" height=\"1079\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se modificó la distribución de los globos aerostáticos mediante eliminación, movimiento y duplicación, procurando mantener la naturalidad del cielo.</p>\n</div>\n</div>\n<!-- JIRAFAS -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 05</span>\n<h3>Jirafa y Jirafa 2</h3>\n<p><strong>Objetivo:</strong> Eliminar la jirafa original de la imagen Jirafa 2 e incorporar dos jirafas provenientes de la fotografía Jirafa.</p>\n<p><strong>Herramientas:</strong> Rellenar según el contenido, Tampón de clonar, máscara de capa y Transformación libre.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrieron las fotografías Jirafa y Jirafa 2 en Photoshop.</div>\n<div class=\"step\"><strong>Paso 2.</strong> En Jirafa 2 se seleccionó y eliminó la jirafa original mediante Rellenar según el contenido.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se utilizó el Tampón de clonar para corregir el pastizal y recuperar la continuidad del fondo.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Desde la fotografía Jirafa se recortó el animal mediante una selección y una máscara de capa.</div>\n<div class=\"step\"><strong>Paso 5.</strong> Se incorporó la jirafa al nuevo escenario y se duplicó para obtener una segunda figura.</div>\n<div class=\"step\"><strong>Paso 6.</strong> Se modificaron las escalas y posiciones utilizando Transformación libre.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/jirafa2.jpg\" width=\"1920\" height=\"1440\" alt=\"\" /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/jirafa.png\" width=\"1919\" height=\"1079\" alt=\"\" /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se reconstruyó el pastizal y se incorporaron dos jirafas de diferentes tamaños, ubicadas fuera de la posición original.</p>\n</div>\n</div>\n<!-- GRULLA -->\n<div class=\"exercise\"><span class=\"tag\">EJERCICIO 06</span>\n<h3>Grulla</h3>\n<p><strong>Objetivo:</strong> Duplicar el ave y ubicar una copia en otro tramo de la rama, integrándola con la vegetación.</p>\n<p><strong>Herramientas:</strong> Selección, máscara de capa y Transformación libre.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrió la fotografía original de la grulla.</div>\n<div class=\"step\"><strong>Paso 2.</strong> Se seleccionó el ave y se realizó el recorte, procurando conservar sus detalles.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se aplicó una máscara de capa para perfeccionar los bordes.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Se duplicó la capa del ave y se utilizó Transformación libre para modificar su tamaño y ubicación.</div>\n<div class=\"step\"><strong>Paso 5.</strong> Se integró la copia con la vegetación, procurando que algunas hojas cubrieran parcialmente su base.</div>\n<h4>Evidencias del proceso</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/grulla.jpg\" width=\"563\" height=\"832\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/ramapajaro.png\" width=\"1919\" height=\"1079\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se duplicó el ave y se incorporó en otro tramo de la rama, procurando mantener una integración natural con las hojas.</p>\n</div>\n</div>\n</section>\n<!-- PARTE 2 -->\n<section id=\"parte2\">\n<h2>02. Fotomontaje: Aparece en Ciudad del Cabo</h2>\n<p>En esta actividad se realiza un fotomontaje utilizando una fotografía personal de cuerpo entero y un paisaje de Ciudad del Cabo.</p>\n<div class=\"card\"><strong>Objetivo:</strong>\n<p>Integrar una fotografía propia en un paisaje, ajustando el recorte, tamaño, iluminación, color y sombra para conseguir una composición visual coherente.</p>\n</div>\n<h3>Herramientas utilizadas</h3>\n<ul>\n<li>Selección de sujeto.</li>\n<li>Máscara de capa.</li>\n<li>Transformación libre.</li>\n<li>Ajustes de brillo y color.</li>\n<li>Creación de sombras.</li>\n</ul>\n<h3>Desarrollo del procedimiento</h3>\n<div class=\"step\"><strong>Paso 1. Fotografía personal.</strong><br />Se tomó una fotografía de cuerpo entero, procurando que los pies fueran visibles y que la iluminación fuera adecuada para el montaje.</div>\n<div class=\"step\"><strong>Paso 2. Preparación del escenario.</strong><br />Se eliminó a la persona original de la fotografía de Ciudad del Cabo y se reconstruyeron las áreas afectadas, conservando las olas, rocas y horizonte.</div>\n<div class=\"step\"><strong>Paso 3. Incorporación de la figura.</strong><br />Se utilizó Selección de sujeto para recortar la fotografía personal y posteriormente se aplicó una máscara de capa.</div>\n<div class=\"step\"><strong>Paso 4. Ajuste de escala.</strong><br />Se modificó el tamaño y la posición de la figura para ubicar los pies sobre una roca, respetando la perspectiva.</div>\n<div class=\"step\"><strong>Paso 5. Integración final.</strong><br />Se ajustaron el brillo y el color de la figura y se incorporó una sombra suave debajo de los pies.</div>\n<h3>Evidencias del fotomontaje</h3>\n<div class=\"card\"><strong>Fotografía personal original</strong>\n<div class=\"evidence\" style=\"margin-top: 10px;\"><img src=\"{{context_path}}/content/resources/WhatsApp Image 2026-12-17 at 17.24.13.jpeg\" width=\"275\" height=\"366\" alt=\"\" /><br /></div>\n</div>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/Ciudad+del+Cabo.jpg\" width=\"1467\" height=\"997\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/ciudad.png\" width=\"1919\" height=\"1079\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se integró la fotografía personal en el paisaje de Ciudad del Cabo, realizando ajustes de escala, iluminación y sombra para conseguir una composición visual coherente.</p>\n</div>\n</section>\n<!-- PARTE 3 -->\n<section id=\"parte3\">\n<h2>03. Retoque de retratos</h2>\n<p>Esta sección comprende dos ejercicios orientados a corregir imperfecciones y mejorar la apariencia de los retratos mediante herramientas de retoque fotográfico.</p>\n<!-- RETRATO PRÁCTICA -->\n<div class=\"exercise\"><span class=\"tag\">RETRATO 01</span>\n<h3>Retrato de práctica</h3>\n<p><strong>Objetivo:</strong> Corregir manchas puntuales del rostro y cuello, suavizar líneas marcadas y conservar la textura natural de la piel.</p>\n<p><strong>Herramientas:</strong> Pincel corrector puntual, Pincel corrector y ajuste de opacidad.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1.</strong> Se abrió la fotografía en blanco y negro proporcionada por el docente.</div>\n<div class=\"step\"><strong>Paso 2.</strong> Se utilizó el Pincel corrector puntual para corregir manchas e imperfecciones del rostro y cuello.</div>\n<div class=\"step\"><strong>Paso 3.</strong> Se aplicó el Pincel corrector tomando muestras de piel cercana para suavizar las líneas más marcadas alrededor de los ojos y en la frente.</div>\n<div class=\"step\"><strong>Paso 4.</strong> Se ajustó la opacidad de la capa de retoque para conservar la textura natural y la expresión de la sonrisa.</div>\n<h4>Evidencias del retoque</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/retrato.jpg\" width=\"1920\" height=\"1264\" alt=\"\" /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/carfa.png\" width=\"1915\" height=\"1068\" alt=\"\" /><br /></strong></div>\n</div>\n<h4>Acercamiento de la zona retocada</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/Screenshot_1.png\" width=\"1919\" height=\"1079\" alt=\"\" /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/brazo.png\" width=\"1919\" height=\"1079\" alt=\"\" /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se corrigieron las imperfecciones indicadas y se suavizaron algunas líneas, procurando conservar la textura de la piel y la expresión original.</p>\n</div>\n</div>\n<!-- RETRATO PROPIO -->\n<div class=\"exercise\"><span class=\"tag\">RETRATO 02</span>\n<h3>Retrato propio</h3>\n<p><strong>Objetivo:</strong> Realizar un retoque facial localizado y mejorar la luminosidad de una fotografía personal.</p>\n<p><strong>Herramientas:</strong> Pincel corrector puntual, Curvas o Niveles y capas de ajuste.</p>\n<h4>Desarrollo del procedimiento</h4>\n<div class=\"step\"><strong>Paso 1. Fotografía inicial.</strong><br />Se tomó una fotografía propia del rostro con iluminación suave y una expresión seleccionada.</div>\n<div class=\"step\"><strong>Paso 2. Corrección de detalles.</strong><br />Se utilizó el Pincel corrector puntual para eliminar manchas temporales, brillos o pequeños detalles que distraían la atención.</div>\n<div class=\"step\"><strong>Paso 3. Ajuste de luminosidad.</strong><br />Se aplicó una capa de ajuste de Curvas o Niveles para mejorar la iluminación y destacar la expresión facial.</div>\n<div class=\"step\"><strong>Paso 4. Comparación.</strong><br />Se compararon las fotografías original y editada al 100 % para revisar la textura de la piel y a tamaño completo para comprobar el resultado general.</div>\n<h4>Evidencias del retoque</h4>\n<div class=\"grid\">\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/WhatsApp Image 2026-12-17 at 17.46.07.jpeg\" width=\"1280\" height=\"960\" alt=\"\" /><br /></strong></div>\n<div class=\"evidence\"><strong><img src=\"{{context_path}}/content/resources/Screenshot_2.png\" width=\"1920\" height=\"1080\" alt=\"\" /><br /></strong></div>\n</div>\n<div class=\"result\"><strong>Resultado obtenido:</strong>\n<p>Se mejoró la luminosidad del retrato y se corrigieron detalles puntuales, procurando conservar los rasgos y la textura natural de la piel.</p>\n</div>\n</div>\n</section>\n<!-- ENTREGA -->\n<section id=\"entrega\">\n<h2>04. Preparación y organización de la entrega</h2>\n<p>En esta sección se presenta la organización de los archivos editables y las evidencias correspondientes a los ejercicios desarrollados.</p>\n<h3>Archivos PSD solicitados</h3>\n<div style=\"overflow-x: auto;\">\n<table style=\"width: 100%; height: 449.969px;\">\n<tbody>\n<tr style=\"height: 46.7969px;\">\n<th style=\"width: 9.892%; height: 46.7969px;\">N.º</th>\n<th style=\"width: 40.4829%; height: 46.7969px;\">Nombre del archivo</th>\n<th style=\"width: 49.5341%; height: 46.7969px;\">Contenido</th>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">01</td>\n<td title=\"rebaño.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/rebaño.psd\" title=\"rebaño.psd\">rebaño.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Eliminación de oveja</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">02</td>\n<td title=\"peces+coral.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/peces+coral.psd\" title=\"peces+coral.psd\">peces+coral.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Eliminación de pez</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">03</td>\n<td title=\"peces+payasos.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/peces+payasos.psd\" title=\"peces+payasos.psd\">peces+payasos.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Duplicación de peces</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">04</td>\n<td title=\"globos+aerostaticos.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/globos+aerostaticos.psd\" title=\"globos+aerostaticos.psd\">globos+aerostaticos.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Edición de globos aerostáticos</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">05</td>\n<td title=\"jirafa.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/jirafa.psd\" title=\"jirafa.psd\">jirafa.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Montaje de dos jirafas</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">06</td>\n<td title=\"grulla.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/grulla.psd\" title=\"grulla.psd\">grulla.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Duplicación del ave</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">07</td>\n<td title=\"Ciudad+del+Cabo.psd\" style=\"width: 40.4829%; height: 44.7969px;\"><a href=\"{{context_path}}/content/resources/Ciudad+del+Cabo.psd\" title=\"Ciudad+del+Cabo.psd\">Ciudad+del+Cabo.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Fotomontaje personal</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">08</td>\n<td style=\"width: 40.4829%; height: 44.7969px;\" title=\"retrato.psd\"><a href=\"{{context_path}}/content/resources/retrato.psd\" title=\"retrato.psd\">retrato.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Retoque del retrato entregado</td>\n</tr>\n<tr style=\"height: 44.7969px;\">\n<td style=\"width: 9.892%; height: 44.7969px;\">09</td>\n<td style=\"width: 40.4829%; height: 44.7969px;\" title=\"Retoque-Retrato.psd\"><a href=\"{{context_path}}/content/resources/Retoque-Retrato.psd\" title=\"Retoque-Retrato.psd\">Retoque-Retrato.psd</a></td>\n<td style=\"width: 49.5341%; height: 44.7969px;\">Retoque del retrato personal</td>\n</tr>\n</tbody>\n</table>\n</div>\n<p><br /></p>\n</section>\n<!-- CONCLUSIONES -->\n<section id=\"conclusiones\">\n<h2>Conclusiones</h2>\n<p>El desarrollo del taller permitió aplicar diferentes herramientas de Adobe Photoshop mediante ejercicios prácticos de edición y manipulación digital de imágenes.</p>\n<p>Durante las actividades se trabajó en la eliminación y duplicación de elementos, reconstrucción de fondos, selección de objetos y creación de fotomontajes, procurando mantener la coherencia visual de las fotografías.</p>\n<p>Asimismo, los ejercicios de retoque facial permitieron practicar la corrección de imperfecciones y los ajustes de luminosidad, teniendo en cuenta la importancia de conservar la textura natural de la piel y los rasgos originales.</p>\n<p>Finalmente, se fortalecieron los conocimientos sobre el manejo de capas, máscaras y herramientas de edición, así como la organización de archivos en formato PSD.</p>\n</section>\n<!-- PIE DE PÁGINA -->\n<div class=\"footer\">\n<h2>FIN DEL TALLER</h2>\n<p>Edición de escenas · Fotomontaje · Retoque de retratos</p>\n<p style=\"font-size: 13px;\">Universidad Central del Ecuador · Diseño Gráfico · 2026</p>\n<a href=\"#inicio\" style=\"color: #e2d9ff;\">↑ Volver al inicio</a></div>\n</div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
